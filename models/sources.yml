@@ -1,0 +1,8 @@
+sources: 
+  - name: northwind_raw 
+    database: AIRBYTE_DATABASE 
+    schema: AIRBYTE_SCHEMA 
+    tables: 
+      - name: CATEGORIES 
+      - name: PRODUCTS 
+      - name: ORDER_DETAILS
